@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!--ភ្ជាប់ទៅកាន់ Font ដើម្បីឱ្យអក្សរមើលទៅស្អាត -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Kantumruy+Pro:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Nav Bar (របារ مឺនុយខាងលើ) -->
+    <nav class="navbar">
+        <div class="logo">ONE.</div>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#projects">PROJECT</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section (ផ្នែកខាងលើដែលមានរូបថត និងឈ្មោះ) -->
+    <header id="home" class="hero-section">
+        <div class="hero-content">
+            <!-- ប្តូររូបភាពត្រង់នេះ៖ ដាក់ឈ្មោះឯកសាររូបថតរបស់អ្នកជំនួស IMG_1279.jpg -->
+            <div class="profile-img-container">
+                <img src="IMG_1279.jpg" alt="Dork Phearun" class="profile-img">
+            </div>
+            <h1><span class="highlight-name">Dork Phearun</span></h1>
+            <p class="subtitle">Web Developer </p>
+            <a href="#projects" class="btn-view">VIEW MY WORK</a>
+        </div>
+    </header>
+
+    <!-- About Me Section (ផ្នែកអំពីខ្ញុំ) -->
+    <section id="about" class="about-section">
+        <h2>ABOUT ME</h2>
+        <p class="about-text">
+            I am a passionate developer with an eye for detail. I love building things that live on the internet, 
+            ranging from websites to complex applications.
+        </p>
+        <p class="skills">HTML C++ UX/UI PHP</p>
+    </section>
+
+    <!-- Projects Section (ផ្នែកគម្រោងផ្សេងៗ) -->
+    <section id="projects" class="projects-section">
+        <h2>CHECK OUT MY PROJECTS</h2>
+        <div class="projects-grid">
+            
+            <!-- គម្រោងទី ១ -->
+            <div class="project-card">
+                <h3>PROJECT ONE</h3>
+                <p class="khmer-text">MY PROJECT</p>
+                <a href="register.html" class="view-link">VIEW</a>
+            </div>
+
+            <!-- គម្រោងទី ២ -->
+            <div class="project-card">
+                <h3>PROJECT TWO</h3>
+                <p class="khmer-text">ទាយលេខទូរស័ព្ទ</p>
+                <a href="phone-guess.html" class="view-link">VIEW</a>
+            </div>
+
+            <!-- គម្រោងទី ៣ -->
+            <div class="project-card">
+                <h3>PROJECT THREE</h3>
+                <p class="khmer-text">កម្មវិធីវាយតម្លៃស្ថានភាពសិស្ស</p>
+                <a href="idstudent.html" class="view-link">VIEW</a>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- Footer (ផ្នែកខាងក្រោមបង្អស់) -->
+    <footer class="footer">
+        <p>Copyright © 2026 ONE. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

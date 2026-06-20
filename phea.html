@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: rgb(100, 237, 237);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: "Roboto Mono", monospace;
+        }
+        .container {
+            width: 80%;
+            height: 600px;
+            display: flex;
+            gap: 1%;
+        }
+        /* LEFT SIDE – 4 BIG BOXES */
+        .box-left {
+            width: 49%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2%;
+        }
+        .big-box {
+            width: 49%;
+            height: 49%;
+            border-radius: 10px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background-color: orange;
+        }
+        .big-box .icon{
+            display: flex;
+        }
+        .small-box .icon{
+            display: flex;
+        }
+        .icon i{
+            margin-top: 2px;
+            width: 20px;
+            height: 20px;
+            background-color: black;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 12px;
+        }
+        .big-box p {
+            font-weight: 700;
+            margin-bottom: 10px;
+            margin-left: 4px;
+        }
+        .value {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .value h3 {
+            font-size: 38px;
+        }
+        .val1 {
+            background: black;
+            padding: 3px 8px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }       
+        .val1 h5 {
+            color: white;
+            font-size: 12px;
+        }
+        /* RIGHT SIDE – 6 SMALL BOXES */
+        .box-right {
+            width: 50%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2%;
+        }
+        .small-box {
+            width: 49%;
+            height: 32%;
+            background-color: lightgray;
+            border-radius: 10px;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .small-box p {
+            font-weight: 700;
+            margin-bottom: 10px;
+            margin-left: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- LEFT 4 BIG BOXES -->
+        <div class="box-left">
+            <div class="big-box" style="background:#F5B400;">
+                <div class="icon">
+                <i class='fas fa-globe'></i>
+                <p>DESIGN</p>
+                </div>
+                <div class="value">
+                    <h3>509</h3>
+                    <div class="val1"><h5>4.53%</h5></div>
+                </div>
+            </div>
+            <div class="big-box" style="background:#A88BFF;">
+                <div class="icon">
+                    <i class='fas fa-globe'></i>
+                    <p>ILLUSTRATION</p>
+                </div>
+                <div class="value">
+                    <h3>498</h3>
+                    <div class="val1"><h5>8.9%</h5></div>
+                </div>
+            </div>
+            <div class="big-box" style="background:#A88BFF;">
+                <div class="icon">
+                    <i class='fas fa-globe'></i>
